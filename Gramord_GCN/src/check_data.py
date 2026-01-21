@@ -1,4 +1,5 @@
 # 文件名: check_data.py
+# 检查 preprocess.py 生成的数据是否正确
 import torch
 import sys
 
